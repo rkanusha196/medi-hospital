@@ -98,8 +98,8 @@
 }
 
 .hero-header {
-    background: url(../img/hero.jpg) top right no-repeat;
-    /* background: url("../img/cover.webp") top right no-repeat;*/
+    /* background: url(../img/hero.jpg) top right no-repeat; */
+    background: url("../img/cover.webp") top right no-repeat;
     background-size: cover; 
     /* background: linear-gradient(to right, #0fcae3, #1c75ac,.5); */
 }
